@@ -1,0 +1,27 @@
+# Maven
+target/
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Secrets — NEVER commit certificates or private keys
+src/main/resources/certificates/*
+!src/main/resources/certificates/.gitkeep
+!src/main/resources/certificates/README.md
+*.pem
+*.crt
+*.key
+*.pfx
+*.p12
+*.jks
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
